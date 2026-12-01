@@ -1,0 +1,16 @@
+# Commit map of the 2026-12-01 history rewrite of sokher-alankar-assets: AI-attribution lines (Co-Authored-By: Claude ... <noreply@anthropic.com>)
+# were removed from commit messages. Authors, dates, trees and other trailers are unchanged; signatures were dropped.
+# One line per commit whose id changed: <old id> <new id>. Commits not listed kept their id.
+# Pre-rewrite backup: OCEANOFANYTHING/ndco-study-archive release git-backups-2026-12-01, sokher-alankar-assets-pre-rewrite-2026-12-01.bundle
+011fcb12c130a8bc7dd2fcbe61793e1d2f19cbd1 94a026d26de2992d07f847ecba958b74f9e72788
+48fa7e6424e563eb01775088faab51c7fdcb99ae d0ce92477a6ed0503982e6d71a23a194e6639d8c
+4b83701d66237f51e10f5da7d177c2e1f0aae0c0 be25b386cc38f09dbe7a9507a33bc670c8edb21a
+4f173499e62b7b78ba6677ebbffdf29aa74916c1 2521842e7505d45d67480b8c35cbbd691d29fdd9
+5e3a369666ba6c55e4d608312c56477092b0d446 c88e0b7f4cc51ae08045c4bb259297fee02541a1
+844fc23f99abb8c8a354d73bdc5633d6ec71812e 0cd84a256c56f1ccdc1739aeed625c218626cd36
+93ec43b9231c33108b01f315b00bbdf8677a1a04 22d9a33cac8b33ab8763cda5960251402894f9cd
+ae2f7884241f5041aab1f52f5a145bb32c62be64 aab0d33a0be10cd37872fee0e1142c297058fd43
+be25b65f2451a1c6888de3a2c155c8d86a92942e 4a2f31ff4f91a604ba5d196524b4bb8277915f1c
+c7d2ae5cb13d3e46400fb90ebeb406e3e1799433 7e9476643f964f4ee53b929e08731b3195db6a71
+f050c4b515f03a3915272c6b7f63898d1f65e3e0 61fbc716574c40c51b8ebe1eea5708f9ffd8985d
+f69b795ceca27be70a328e4c2e196a69a82111f6 a0f14618b676e293b11f3c18b7ade5bc6dd7cb72
